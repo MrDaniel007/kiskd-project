@@ -21,11 +21,11 @@ const handleRemove = (id) => {
 
   return (
     <div className="like-page">
-      <h2>❤️ Favorites</h2>
+     <div className="favor"><h2 className="inside">❤️ Favorites</h2></div>
 
       {likedItems.length === 0 ? (
         <div className="like-empty">
-          <p>You don't have any favorites... but that's easy to fix. 😎</p>
+          <p className="text">You don't have any favorites... but that's easy to fix. 😎</p>
           <img src="https://placehold.co/600x400?text=No+Favorites" alt="No favorites" />
         </div>
       ) : (

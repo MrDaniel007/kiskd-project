@@ -1,20 +1,21 @@
 import React, {useState, useEffect} from 'react'
 import "./Banner.scss"
-import shoes from "../../assets/image/shoes.png"
-
+import banner1 from '../../assets/image/banner1.avif'
+import banner2 from '../../assets/image/banner2.jpg'
+import banner3 from '../../assets/image/banner3.webp'
 function Banner() {
 const images = [
   {
-    main: "/src/assets/image/banner1.avif",
-    thumbs: ["/src/assets/image/banner2.jpg", "/src/assets/image/banner3.webp"],
+    main: banner1,
+    thumbs: [banner2, banner3],
   },
   {
-    main: "/src/assets/image/banner2.jpg",
-    thumbs: ["/src/assets/image/banner1.avif", "/src/assets/image/banner3.webp"],
+    main: banner2,
+    thumbs: [banner1, banner3],
   },
   {
-    main: "/src/assets/image/banner3.webp",
-    thumbs: ["/src/assets/image/banner1.avif", "/src/assets/image/banner2.jpg"],
+    main: banner3,
+    thumbs: [banner1, banner2],
   },
 ];
 

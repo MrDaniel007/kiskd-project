@@ -17,6 +17,7 @@ import Like from "./components/like/Like";
 import OrderConfirmation from "./components/orderConfirmation/OrderConfirmation";
 import Casual from "./components/additionalCategory/casual/Casual";
 import Lbasketball from "./components/additionalCategory/basketball/Lbasketball";
+import Fibonacci from "./pages/Fibonacci"
 
 const myRouter = createBrowserRouter([
     {
@@ -90,6 +91,10 @@ const myRouter = createBrowserRouter([
             {
                 path: "lbasketball",
                 element: <Lbasketball/>
+            },
+            {
+                path: "fibonacci",
+                element: <Fibonacci/>
             }
         ]
     }
