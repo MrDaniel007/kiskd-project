@@ -1,4 +1,3 @@
-
 .big-words {
   font-family: "Rubik", sans-serif;
   font-weight: 600;
@@ -16,22 +15,23 @@ position: relative;
     color: rgb(34, 104, 184);
   }
 }
-
-
 .banner-container {
   position: relative;
   width: 100%;
   max-width: 1320px;
   margin: 0 auto;
+  overflow: hidden; // Чтобы ничего не вылетало
+  border-radius: 48px; // Сделаем покрасивее, как у брендов
 
   .main-banner {
     width: 100%;
-    height: auto;
-    object-fit: contain;
-    border-radius: 12px;
+    // Фиксируем соотношение сторон (например, 16/9 или 21/9)
+    aspect-ratio: 16 / 7; 
+    object-fit: cover; // Картинка заполнит всё пространство без искажений
     opacity: 0;
     transition: opacity 0.5s ease-in-out;
-z-index: 2;
+    display: block;
+
     &.fade {
       opacity: 1;
     }
@@ -39,21 +39,43 @@ z-index: 2;
 
   .thumbnails {
     position: absolute;
-    bottom: 20px;
-    right: 20px;
+    bottom: 30px;
+    right: 30px;
     display: flex;
     gap: 12px;
-    z-index: 1;
+    z-index: 10;
 
     .thumb {
-      width: 150px;
-      height: auto;
-      border-radius: 8px;
+      width: 120px;
+      aspect-ratio: 1; // Делаем превьюшки квадратными
+      object-fit: cover;
+      border-radius: 12px;
+      border: 2px solid rgba(255, 255, 255, 0.5);
       cursor: pointer;
-      transition: transform 0.3s ease;
+      transition: all 0.3s ease;
 
       &:hover {
-        transform: scale(1.05);
+        transform: translateY(-5px);
+        border-color: #fff;
+      }
+    }
+  }
+}
+
+// Адаптивка для маленьких экранов
+@media (max-width: 768px) {
+  .banner-container {
+    .main-banner {
+      aspect-ratio: 4 / 3; // На мобилках лучше делать картинку более "квадратной"
+    }
+    
+    .thumbnails {
+      bottom: 10px;
+      right: 10px;
+      gap: 8px;
+      
+      .thumb {
+        width: 60px; // Уменьшаем превьюшки на телефоне
       }
     }
   }

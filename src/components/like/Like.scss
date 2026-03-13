@@ -61,4 +61,24 @@
       }
     }
   }
+} 
+  .text {
+    font-size: 20px;
+    color: #333;
+    padding-left: 10px;
+  }
+ .favor {
+    width: 90%;
+    height: 50px;
+    border-radius: 12px;
+    background-color: aliceblue;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    .inside {
+      font-size: 20px;
+      font-weight: 600;
+  }
 }
